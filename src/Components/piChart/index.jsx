@@ -18,6 +18,12 @@ const PieChart = ({ stats, selectedYear }) => {
             orient: 'vertical',
             left: 'left',
         },
+        // label: {
+        //     show: true,
+        //     formatter: '{b}: {c}',
+        //     fontSize: 12,
+        //     color: '#000'
+        // },
         series: [
             {
                 name: 'Registrations',
